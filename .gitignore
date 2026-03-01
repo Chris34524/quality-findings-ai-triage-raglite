@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# Chroma persistence / local DB
+chroma_store/
+findings.db
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store

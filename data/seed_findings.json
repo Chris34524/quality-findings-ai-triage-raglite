@@ -1,0 +1,7 @@
+[
+  {"vin":"3FA6P0H7XGR000001","description":"Raspon visible en fascia delantera lado derecho, pintura levantada.","severity":"C","station":"Detallado"},
+  {"vin":"3FA6P0H7XGR000002","description":"Puerta derecha no alinea, gap irregular en parte superior.","severity":"B","station":"Ensamble"},
+  {"vin":"3FA6P0H7XGR000003","description":"Testigo de ABS encendido en tablero al encender unidad.","severity":"A","station":"Prueba"},
+  {"vin":"3FA6P0H7XGR000004","description":"Etiqueta de identificación mal colocada, texto ilegible.","severity":"C","station":"Recibo"},
+  {"vin":"3FA6P0H7XGR000005","description":"Fuga leve de aire audible en conexión de línea cerca del depósito.","severity":"B","station":"Ensamble"}
+]
